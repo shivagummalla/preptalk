@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+  <title id="title">Figure 4.1. Logical architecture of PrepTalk</title>
+  <desc id="desc">A browser interface sends interview responses to a Flask API. The API uses a transcript analysis engine and stores questions, attempts, and analytics in MongoDB or an in-memory fallback.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7faff"/><stop offset="1" stop-color="#edf3f8"/></linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23395b"/><stop offset="1" stop-color="#365a86"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#23395b" flood-opacity=".12"/></filter>
+    <marker id="arrowTeal" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1L10 6 1 11" fill="none" stroke="#2c7a7b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1L10 6 1 11" fill="none" stroke="#6382a5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#202733}
+      .title{font-size:38px;font-weight:750;letter-spacing:-.7px;fill:#23395b}
+      .subtitle{font-size:17px;fill:#586575}
+      .cardtitle{font-size:23px;font-weight:700;fill:#23395b}
+      .kicker{font-size:12px;font-weight:700;letter-spacing:1.6px;fill:#2c7a7b}
+      .item{font-size:16px;fill:#354355}
+      .small{font-size:13px;fill:#586575}
+      .tag{font-size:13px;font-weight:650;fill:#2c7a7b}
+      .label{font-size:13px;font-weight:650;fill:#365a86}
+    </style>
+  </defs>
+  <rect width="1600" height="920" rx="28" fill="url(#bg)"/>
+  <circle cx="1450" cy="95" r="180" fill="#dce9f0" opacity=".55"/>
+  <circle cx="138" cy="825" r="130" fill="#d9ece9" opacity=".42"/>
+  <text x="80" y="92" class="kicker">SYSTEM DESIGN  /  PREPTALK</text>
+  <text x="80" y="145" class="title">Figure 4.1. Logical architecture</text>
+  <text x="80" y="180" class="subtitle">From browser-based interview practice to feedback analysis and persistent progress data</text>
+
+  <!-- Main architecture cards -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="260" width="320" height="430" rx="22" fill="#ffffff"/>
+    <rect x="460" y="260" width="320" height="430" rx="22" fill="#ffffff"/>
+    <rect x="850" y="260" width="320" height="430" rx="22" fill="#ffffff"/>
+    <rect x="1240" y="260" width="290" height="430" rx="22" fill="#ffffff"/>
+  </g>
+  <path d="M70 282a22 22 0 0 1 22-22h276a22 22 0 0 1 22 22v8H70z" fill="#dcefeb"/>
+  <path d="M460 282a22 22 0 0 1 22-22h276a22 22 0 0 1 22 22v8H460z" fill="#dce5f0"/>
+  <path d="M850 282a22 22 0 0 1 22-22h276a22 22 0 0 1 22 22v8H850z" fill="#e6e1f4"/>
+  <path d="M1240 282a22 22 0 0 1 22-22h246a22 22 0 0 1 22 22v8h-290z" fill="#f5e8d7"/>
+
+  <!-- Browser -->
+  <g transform="translate(98 322)">
+    <rect x="0" y="0" width="46" height="38" rx="8" fill="#e7f3f1"/>
+    <rect x="8" y="8" width="30" height="21" rx="3" fill="none" stroke="#2c7a7b" stroke-width="2"/>
+    <path d="M13 34h20M23 29v5" stroke="#2c7a7b" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="160" y="337" class="kicker">01  CLIENT</text>
+  <text x="160" y="365" class="cardtitle">Browser interface</text>
+  <text x="98" y="416" class="item">React application (Vite)</text>
+  <text x="98" y="453" class="item">Practice &amp; question flow</text>
+  <text x="98" y="490" class="item">Recorder and transcript editor</text>
+  <text x="98" y="527" class="item">Progress dashboard</text>
+  <text x="98" y="564" class="item">Fetch API client</text>
+  <rect x="98" y="615" width="208" height="34" rx="17" fill="#e7f3f1"/>
+  <text x="116" y="637" class="tag">Transcript + duration</text>
+
+  <!-- Flask API -->
+  <g transform="translate(488 322)">
+    <rect x="0" y="0" width="46" height="38" rx="8" fill="#edf1f7"/>
+    <path d="M12 11h22M12 19h22M12 27h14" stroke="#365a86" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="8" cy="11" r="1.7" fill="#2c7a7b"/><circle cx="8" cy="19" r="1.7" fill="#2c7a7b"/><circle cx="8" cy="27" r="1.7" fill="#2c7a7b"/>
+  </g>
+  <text x="550" y="337" class="kicker">02  SERVICE LAYER</text>
+  <text x="550" y="365" class="cardtitle">Flask API</text>
+  <text x="488" y="416" class="item">Session &amp; health endpoints</text>
+  <text x="488" y="453" class="item">Questions blueprint</text>
+  <text x="488" y="490" class="item">Attempts blueprint</text>
+  <text x="488" y="527" class="item">Analytics blueprint</text>
+  <text x="488" y="564" class="item">Optional transcription route</text>
+  <rect x="488" y="615" width="204" height="34" rx="17" fill="#edf1f7"/>
+  <text x="506" y="637" class="tag">HTTP / JSON · /api</text>
+
+  <!-- Analysis engine -->
+  <g transform="translate(878 322)">
+    <rect x="0" y="0" width="46" height="38" rx="8" fill="#f0ecf8"/>
+    <path d="M10 28l7-9 6 5 11-14" fill="none" stroke="#7058a5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="34" cy="10" r="2.3" fill="#7058a5"/>
+  </g>
+  <text x="940" y="337" class="kicker">03  SCORING</text>
+  <text x="940" y="365" class="cardtitle">Analysis engine</text>
+  <text x="878" y="416" class="item">Rule-based transcript analysis</text>
+  <text x="878" y="453" class="item">Filler words &amp; speaking pace</text>
+  <text x="878" y="490" class="item">Pauses and STAR structure</text>
+  <text x="878" y="527" class="item">Component and overall scores</text>
+  <text x="878" y="564" class="item">Feedback returned to API</text>
+  <rect x="878" y="615" width="230" height="34" rx="17" fill="#f0ecf8"/>
+  <text x="896" y="637" class="tag">analysis.py · Python</text>
+
+  <!-- Data storage -->
+  <g transform="translate(1268 322)">
+    <rect x="0" y="0" width="46" height="38" rx="8" fill="#fbf1e4"/>
+    <ellipse cx="23" cy="11" rx="13" ry="5" fill="none" stroke="#b47b39" stroke-width="2"/>
+    <path d="M10 11v16c0 3 6 5 13 5s13-2 13-5V11M10 19c0 3 6 5 13 5s13-2 13-5" fill="none" stroke="#b47b39" stroke-width="2"/>
+  </g>
+  <text x="1330" y="337" class="kicker">04  PERSISTENCE</text>
+  <text x="1330" y="365" class="cardtitle">Data storage</text>
+  <text x="1268" y="416" class="item">MongoDB</text>
+  <text x="1268" y="447" class="small">questions · attempts · analytics</text>
+  <path d="M1268 470h234" stroke="#e8edf2" stroke-width="1.5"/>
+  <text x="1268" y="510" class="item">In-memory fallback</text>
+  <text x="1268" y="541" class="small">Used if MongoDB is unavailable</text>
+  <rect x="1268" y="615" width="226" height="34" rx="17" fill="#fbf1e4"/>
+  <text x="1286" y="637" class="tag">MongoDB / fallback</text>
+
+  <!-- Flow arrows -->
+  <path d="M398 455h48" fill="none" stroke="#2c7a7b" stroke-width="3" marker-end="url(#arrowTeal)"/>
+  <rect x="381" y="407" width="87" height="28" rx="14" fill="#f7faff"/>
+  <text x="390" y="426" class="label">API request</text>
+  <path d="M788 455h48" fill="none" stroke="#2c7a7b" stroke-width="3" marker-end="url(#arrowTeal)"/>
+  <rect x="766" y="407" width="95" height="28" rx="14" fill="#f7faff"/>
+  <text x="775" y="426" class="label">Analyze text</text>
+  <path d="M1178 455h48" fill="none" stroke="#2c7a7b" stroke-width="3" marker-end="url(#arrowTeal)"/>
+  <rect x="1151" y="407" width="102" height="28" rx="14" fill="#f7faff"/>
+  <text x="1160" y="426" class="label">Save results</text>
+
+  <!-- Return flow -->
+  <path d="M1385 726v62H230v-62" fill="none" stroke="#6382a5" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arrowBlue)"/>
+  <rect x="572" y="768" width="458" height="40" rx="20" fill="#eaf0f6"/>
+  <text x="606" y="794" class="label">Scores, feedback &amp; progress data return to the browser</text>
+
+  <text x="80" y="866" class="small">Audio transcription is optional; the normal practice flow submits the reviewed transcript for analysis.</text>
+  <text x="1520" y="866" text-anchor="end" class="small">PREPTALK  ·  SYSTEM DESIGN</text>
+</svg>
